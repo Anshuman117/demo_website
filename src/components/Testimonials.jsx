@@ -18,8 +18,8 @@ const Testimonials = () => {
       <div className="testimonials-card card">
         <div className="testimonials-content">
           <div className="testimonial-image-container">
-            {/* Placeholder for the user image, we can just use a colored block or a stock image URL */}
-            <div className="testimonial-image" style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80)' }}>
+            {/* User uploaded image */}
+            <div className="testimonial-image" style={{ backgroundImage: 'url("/mbida messi.png")' }}>
               <div className="testimonial-author">
                 <h4>Mbida Messi</h4>
                 <p>Founder ERC Music Market Store</p>
