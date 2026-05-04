@@ -1,0 +1,135 @@
+.footer-wrapper {
+  padding: 64px;
+  border-radius: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 64px;
+}
+
+.footer-links-grid {
+  display: flex;
+  gap: 80px;
+  flex: 1;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-col h4 {
+  color: var(--white);
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.footer-col a {
+  color: #a1a1aa;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: var(--white);
+}
+
+.footer-info {
+  flex: 1;
+  max-width: 400px;
+}
+
+.footer-info p {
+  color: #a1a1aa;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+  border-top: 1px solid #333;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.social-pill {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  border-radius: 100px;
+  color: #a1a1aa;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.social-pill:hover {
+  border-color: #666;
+  color: var(--white);
+}
+
+.footer-copyright {
+  display: flex;
+}
+
+.copyright-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 24px;
+  border: 1px solid #333;
+  border-radius: 100px;
+  color: #a1a1aa;
+  font-size: 13px;
+  width: 400px; /* makes it wide like the image */
+}
+
+.copyright-icon {
+  display: flex;
+  gap: 2px;
+  background: var(--white);
+  padding: 4px;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.copyright-icon .dot {
+  width: 4px;
+  height: 8px;
+  background: var(--black);
+  border-radius: 4px;
+}
+
+@media (max-width: 1024px) {
+  .footer-top {
+    flex-direction: column;
+  }
+  .footer-links-grid {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .copyright-pill {
+    width: 100%;
+  }
+}
