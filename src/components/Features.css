@@ -154,6 +154,8 @@
   width: 100%;
   height: auto;
   object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
 }
 
 .logo-circle.evernote {

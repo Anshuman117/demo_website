@@ -85,8 +85,8 @@ const Features = () => {
               </div>
             </div>
 
-            <div className="feature-card card-dark middle-bottom" style={{ padding: 0, overflow: 'hidden' }}>
-              <img src="/Card (1).png" alt="Centralize Communication" style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'high-quality' }} />
+            <div className="feature-card card-dark middle-bottom" style={{ padding: 0, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <img src="/Card (1).png" alt="Centralize Communication" style={{ width: '100%', height: '100%', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast' }} />
             </div>
           </div>
 

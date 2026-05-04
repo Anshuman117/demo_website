@@ -20,10 +20,7 @@ const Testimonials = () => {
           <div className="testimonial-image-container">
             {/* User uploaded image */}
             <div className="testimonial-image" style={{ backgroundImage: 'url("/mbida messi.png")' }}>
-              <div className="testimonial-author">
-                <h4>Mbida Messi</h4>
-                <p>Founder ERC Music Market Store</p>
-              </div>
+              {/* Text is baked into the image */}
             </div>
           </div>
           
